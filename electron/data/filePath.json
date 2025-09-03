@@ -1,0 +1,62 @@
+[
+  {
+    "id": "256c50b7",
+    "name": "刘惜君 - 光",
+    "area": "东瀛",
+    "type": "真实",
+    "code": "刘惜君 - 光",
+    "imgUrl": "",
+    "rate": 0,
+    "role": "",
+    "tagList": [],
+    "description": "",
+    "isUpdate": true,
+    "path": "D://TEST/videoManage3/刘惜君/当我身边空无一人/刘惜君 - 光.mp3",
+    "date": "2024-01-10 17:19:42"
+  },
+  {
+    "id": "b007fe30",
+    "name": "刘惜君 - 我与青春在赛跑",
+    "area": "东瀛",
+    "type": "真实",
+    "code": "刘惜君 - 我与青春在赛跑",
+    "imgUrl": "",
+    "rate": 0,
+    "role": "",
+    "tagList": [],
+    "description": "",
+    "isUpdate": true,
+    "path": "D://TEST/videoManage3/刘惜君/群星/你好，对方辩友 电视原声带/刘惜君 - 我与青春在赛跑.mp3",
+    "date": "2024-01-10 17:19:42"
+  },
+  {
+    "id": "4b01b6c7",
+    "name": "刘惜君 - 菩提偈",
+    "area": "东瀛",
+    "type": "真实",
+    "code": "刘惜君 - 菩提偈",
+    "imgUrl": "",
+    "rate": 0,
+    "role": "",
+    "tagList": [],
+    "description": "",
+    "isUpdate": true,
+    "path": "D://TEST/videoManage3/刘惜君/菩提偈/刘惜君 - 菩提偈.mp3",
+    "date": "2024-01-10 17:19:42"
+  },
+  {
+    "id": "f328e1a7",
+    "name": "刘惜君 - 不过是爱情",
+    "area": "东瀛",
+    "type": "真实",
+    "code": "刘惜君 - 不过是爱情",
+    "imgUrl": "",
+    "rate": 0,
+    "roleId": "28772510",
+    "tagList": [],
+    "description": "",
+    "isUpdate": true,
+    "path": "D://TEST/videoManage3/刘惜君/郭思达/独家记忆 OST大碟/刘惜君 - 不过是爱情.mp3",
+    "date": "2024-01-10 17:19:42"
+  }
+]
